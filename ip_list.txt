@@ -1,0 +1,8 @@
+# IP list for spam monitoring
+# One entry per line: IP, CIDR, or dash range
+# Lines starting with # are ignored
+
+# Example:
+# 1.2.3.4
+# 192.168.1.0/24
+# 10.0.0.1-10
